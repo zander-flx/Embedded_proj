@@ -1,0 +1,29 @@
+C:/Users/User/Desktop/Embedded_proj/_testbench/tb_uart_tx.sv {1 {vlog -work work -sv -stats=none C:/Users/User/Desktop/Embedded_proj/_testbench/tb_uart_tx.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_uart_tx
+
+Top level modules:
+	tb_uart_tx
+
+} {} {}} C:/Users/User/Desktop/Embedded_proj/UART/uart_tx.sv {1 {vlog -work work -sv -stats=none C:/Users/User/Desktop/Embedded_proj/UART/uart_tx.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module uart_tx
+
+Top level modules:
+	uart_tx
+
+} {} {}} C:/Users/User/Desktop/Embedded_proj/_testbench/tb_baud_gen.sv {1 {vlog -work work -sv -stats=none C:/Users/User/Desktop/Embedded_proj/_testbench/tb_baud_gen.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_baud_gen
+
+Top level modules:
+	tb_baud_gen
+
+} {} {}} C:/Users/User/Desktop/Embedded_proj/UART/baud_gen.sv {1 {vlog -work work -sv -stats=none C:/Users/User/Desktop/Embedded_proj/UART/baud_gen.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module baud_gen
+
+Top level modules:
+	baud_gen
+
+} {} {}}
