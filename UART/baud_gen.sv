@@ -26,7 +26,7 @@ module baud_gen #(
 (
     input   logic   clk,        // clock input
     input   logic   rst_n,      // reset input
-    output  logic   tick       // tick output
+    output  logic   tick        // tick output
 ); 
 
     // local parameters
