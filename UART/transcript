@@ -1,0 +1,5 @@
+# Compile of baud_gen.sv was successful.
+# Compile of uart_tx.sv was successful.
+# Compile of tb_baud_gen.sv was successful.
+# Compile of tb_uart_tx.sv was successful.
+# 4 compiles, 0 failed with no errors.
